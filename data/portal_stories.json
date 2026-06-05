@@ -1,0 +1,92 @@
+[
+  {
+    "id": "story-001",
+    "title": "Kota Tua: A Walk Through Jakarta's Colonial Heart",
+    "category": "things to do",
+    "imageUrl": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80",
+    "views": 21430,
+    "likes": 1847,
+    "date": "2026-05-18"
+  },
+  {
+    "id": "story-002",
+    "title": "Sunrise at Monas: Why You Should Go Before 7AM",
+    "category": "things to do",
+    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+    "views": 18200,
+    "likes": 1340,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "story-003",
+    "title": "Jakarta Street Food: 12 Dishes You Can't Miss",
+    "category": "food & drink",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80",
+    "views": 34500,
+    "likes": 2890,
+    "date": "2026-05-20"
+  },
+  {
+    "id": "story-004",
+    "title": "Istiqlal Mosque: Southeast Asia's Grandest House of Prayer",
+    "category": "culture",
+    "imageUrl": "https://images.unsplash.com/photo-1569834632083-34b89432e9fb?w=800&q=80",
+    "views": 15600,
+    "likes": 1120,
+    "date": "2026-05-17"
+  },
+  {
+    "id": "story-005",
+    "title": "Ancol Dreamland: Jakarta's Waterfront Escape",
+    "category": "things to do",
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+    "views": 12800,
+    "likes": 980,
+    "date": "2026-05-16"
+  },
+  {
+    "id": "story-006",
+    "title": "Glodok Night Market: Noodles, Dumplings and Dragon Lights",
+    "category": "food & drink",
+    "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
+    "views": 19900,
+    "likes": 1650,
+    "date": "2026-05-15"
+  },
+  {
+    "id": "story-007",
+    "title": "Taman Mini Indonesia Indah: 34 Provinces in One Afternoon",
+    "category": "culture",
+    "imageUrl": "https://images.unsplash.com/photo-1568454537842-d933259bb258?w=800&q=80",
+    "views": 9400,
+    "likes": 730,
+    "date": "2026-05-14"
+  },
+  {
+    "id": "story-008",
+    "title": "Jakarta Bay Sunset Cruise: The City Seen from the Sea",
+    "category": "things to do",
+    "imageUrl": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80",
+    "views": 11200,
+    "likes": 890,
+    "date": "2026-05-13"
+  },
+  {
+    "id": "story-009",
+    "title": "Coffee Hopping in Kemang: Jakarta's Coolest Café Strip",
+    "category": "food & drink",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80",
+    "views": 8700,
+    "likes": 610,
+    "date": "2026-05-12"
+  },
+  {
+    "id": "story-010",
+    "title": "National Museum of Indonesia: Art, Artifacts and the Elephant Statue",
+    "category": "culture",
+    "imageUrl": "https://images.unsplash.com/photo-1552751753-0fc84ae5b6c8?w=800&q=80",
+    "views": 7300,
+    "likes": 495,
+    "date": "2026-05-11"
+  }
+]

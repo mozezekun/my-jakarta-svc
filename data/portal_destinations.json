@@ -1,0 +1,71 @@
+[
+  {
+    "id": "jakarta",
+    "name": "Jakarta",
+    "type": "major_city",
+    "minimap_svg_url": "/assets/maps/jakarta-highlight.svg",
+    "sub_areas": [
+      {"id": "central-jakarta", "name": "Central Jakarta"},
+      {"id": "south-jakarta", "name": "South Jakarta"},
+      {"id": "north-jakarta", "name": "North Jakarta"},
+      {"id": "east-jakarta", "name": "East Jakarta"},
+      {"id": "west-jakarta", "name": "West Jakarta"}
+    ]
+  },
+  {
+    "id": "bali",
+    "name": "Bali",
+    "type": "island",
+    "minimap_svg_url": "/assets/maps/bali-highlight.svg",
+    "sub_areas": [
+      {"id": "seminyak", "name": "Seminyak"},
+      {"id": "ubud", "name": "Ubud"},
+      {"id": "kuta", "name": "Kuta"},
+      {"id": "nusa-dua", "name": "Nusa Dua"}
+    ]
+  },
+  {
+    "id": "yogyakarta",
+    "name": "Yogyakarta",
+    "type": "major_city",
+    "minimap_svg_url": "/assets/maps/yogyakarta-highlight.svg",
+    "sub_areas": [
+      {"id": "malioboro", "name": "Malioboro"},
+      {"id": "prambanan", "name": "Prambanan"},
+      {"id": "borobudur", "name": "Borobudur"}
+    ]
+  },
+  {
+    "id": "lombok",
+    "name": "Lombok",
+    "type": "island",
+    "minimap_svg_url": "/assets/maps/lombok-highlight.svg",
+    "sub_areas": [
+      {"id": "senggigi", "name": "Senggigi"},
+      {"id": "kuta-lombok", "name": "Kuta Lombok"},
+      {"id": "gili-islands", "name": "Gili Islands"}
+    ]
+  },
+  {
+    "id": "labuan-bajo",
+    "name": "Labuan Bajo",
+    "type": "nature",
+    "minimap_svg_url": "/assets/maps/labuan-bajo-highlight.svg",
+    "sub_areas": [
+      {"id": "komodo-island", "name": "Komodo Island"},
+      {"id": "rinca-island", "name": "Rinca Island"},
+      {"id": "padar-island", "name": "Padar Island"}
+    ]
+  },
+  {
+    "id": "raja-ampat",
+    "name": "Raja Ampat",
+    "type": "nature",
+    "minimap_svg_url": "/assets/maps/raja-ampat-highlight.svg",
+    "sub_areas": [
+      {"id": "waigeo", "name": "Waigeo"},
+      {"id": "misool", "name": "Misool"},
+      {"id": "sorong", "name": "Sorong"}
+    ]
+  }
+]

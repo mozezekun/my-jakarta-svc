@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-001",
+        "name": "National Monument (Monas)",
+        "category": "monument",
+        "description": "A 132m obelisk in the center of Merdeka Square, symbolizing the fight for Indonesia.",
+        "image_url": "/assets/monas.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8272, -6.1754]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-002",
+        "name": "Istiqlal Mosque",
+        "category": "religious",
+        "description": "The largest mosque in Southeast Asia, a symbol of Indonesian independence and national unity.",
+        "image_url": "/assets/istiqlal.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8317, -6.1700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-003",
+        "name": "Jakarta Cathedral",
+        "category": "religious",
+        "description": "A Roman Catholic cathedral built in neo-gothic style, standing across from Istiqlal Mosque.",
+        "image_url": "/assets/cathedral.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8312, -6.1706]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-004",
+        "name": "Kota Tua (Old Town)",
+        "category": "historical",
+        "description": "Jakarta's historic colonial district featuring Dutch-era buildings, museums, and vibrant street art.",
+        "image_url": "/assets/kotatua.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8133, -6.1352]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-005",
+        "name": "National Museum of Indonesia",
+        "category": "museum",
+        "description": "Home to one of the finest collections of Indonesian cultural artifacts, also known as the Elephant Museum.",
+        "image_url": "/assets/national_museum.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8222, -6.1766]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-006",
+        "name": "Ancol Dreamland",
+        "category": "recreation",
+        "description": "A massive waterfront recreation complex in North Jakarta featuring theme parks, beaches, and nightlife.",
+        "image_url": "/assets/ancol.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8358, -6.1239]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-007",
+        "name": "Grand Indonesia Shopping Mall",
+        "category": "shopping",
+        "description": "One of Jakarta's most prestigious shopping centers, located in the heart of the city.",
+        "image_url": "/assets/grand_indonesia.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8218, -6.1947]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-008",
+        "name": "Taman Mini Indonesia Indah",
+        "category": "cultural",
+        "description": "A cultural theme park showcasing the diversity of Indonesia's 34 provinces in miniature form.",
+        "image_url": "/assets/taman_mini.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8951, -6.3024]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-009",
+        "name": "Ragunan Zoo",
+        "category": "recreation",
+        "description": "A sprawling 140-hectare zoo in South Jakarta housing over 4,000 animals from around 500 species.",
+        "image_url": "/assets/ragunan.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8204, -6.3120]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-010",
+        "name": "Semanggi Interchange",
+        "category": "landmark",
+        "description": "Jakarta's iconic cloverleaf highway interchange, a symbol of the city's modern infrastructure.",
+        "image_url": "/assets/semanggi.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8228, -6.2253]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-011",
+        "name": "Glodok Chinatown",
+        "category": "cultural",
+        "description": "Jakarta's vibrant Chinatown, a historic trading district known for electronics markets and street food.",
+        "image_url": "/assets/glodok.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8120, -6.1484]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lnd-012",
+        "name": "Jakarta History Museum",
+        "category": "museum",
+        "description": "Housed in the former Batavia City Hall, this museum documents Jakarta's history from prehistoric times.",
+        "image_url": "/assets/history_museum.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8134, -6.1356]
+      }
+    }
+  ]
+}
